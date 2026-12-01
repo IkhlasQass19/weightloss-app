@@ -1,22 +1,25 @@
-# Weight Loss Tracker - Expo / React Native
+# Weight Loss Tracker
+
+An Expo and React Native app for logging weight, nutrition, activity and sleep. The history view brings daily entries together, and React Native AsyncStorage keeps them on the device between sessions.
+
+## Run locally
+
+With Node.js 20 or later, run these commands from the repository root.
+
+```sh
+npm install
+npm start
+```
+
+The Expo CLI prints the available launch options. The tracking form, history view and storage logic are in [App.js](App.js).
 
 ## Build an Android APK
 
-1. Install Node.js 20+ and Git.
-2. In this folder run:
-   npm install
-   npx eas login
-   npm run build:apk
-3. EAS will build an installable `.apk` using the `preview` profile.
-4. Open the build link on your Android phone and install the APK.
+Sign in to Expo and start the EAS build from the same directory.
 
-## Test locally
-npm install
-npx expo start
+```sh
+npx eas login
+npm run build:apk
+```
 
-## App contents
-- Daily weight, calories, protein, steps, sleep, hunger, energy, and training log
-- Local on-device storage
-- History view
-- Progress to 65 kg
-- Your current aggressive-but-moderate coaching targets
+The preview profile selects an APK for internal distribution. When the build finishes, use the EAS build link to install it on an Android device. [Build profiles](eas.json) · [Project scripts](package.json)
